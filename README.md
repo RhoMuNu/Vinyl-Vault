@@ -1,17 +1,19 @@
 # Vinyl Vault
 
-A responsive collection app for vinyl records, CDs, and cassettes. The first milestone serves the My Collection empty state at `/` using the Next.js App Router and strict TypeScript.
+A responsive collection app for vinyl records, CDs, and cassettes. Returning collectors sign in with email and password to open My Collection at `/`.
 
 ## Local setup
 
-Use Node.js 22.12 or newer and npm. From the repository root, install the locked dependencies and start the development server.
+Use Node.js 22.12 or newer and npm. Copy `.env.example` to `.env.local` in the repository root. Set `SUPABASE_URL` to your project's API URL and `SUPABASE_PUBLISHABLE_KEY` to its publishable key. For a local Supabase stack, use the API URL and publishable key from `supabase status`.
+
+Enable the Email provider in Supabase Auth. For a new project, create a confirmed collector with an email and password under Authentication → Users. From the repository root, install dependencies and start the app.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [My Collection](http://localhost:3000). Stop the server with Ctrl+C. This milestone runs without a database or API credentials.
+Open [My Collection](http://localhost:3000) and sign in. Reload the page or open the same URL in a second tab to verify the session persists. Select **Sign out**, then revisit the collection URL in either tab. The app should return to sign-in. Stop the server with Ctrl+C.
 
 ## Verify a clean checkout
 

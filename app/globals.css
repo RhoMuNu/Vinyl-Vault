@@ -14,9 +14,17 @@ body { margin: 0; }
 }
 
 .masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   padding-block: 1.4rem;
   border-bottom: 1px solid #aaa394;
 }
+
+.auth-form { display: grid; gap: 1.2rem; max-width: 24rem; }
+.auth-form label { display: grid; gap: .4rem; font-weight: 600; }
+.auth-form input { min-width: 0; padding: .8rem; font: inherit; border: 1px solid #847a68; border-radius: .25rem; }
+button { padding: .65rem 1.15rem; background: #39352b; color: white; border: 0; border-radius: .25rem; font: inherit; cursor: pointer; }
 
 .brand {
   display: inline-flex;

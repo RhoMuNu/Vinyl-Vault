@@ -37,7 +37,7 @@ Each checkbox is one proposed commit. The text in backticks is its suggested Git
 ### 1. My first crate
 
 - [x] `chore(app): scaffold the Next.js App Router project` — Create a responsive My Collection page, enable strict TypeScript checking, and document local setup. From a clean checkout, run the type check, start the app, and build it successfully.
-- [ ] `feat(auth): add collector sign-in and sign-out` — Connect Supabase Auth. Verify a returning collector can open My Collection and signing out closes access.
+- [x] `feat(auth): add collector sign-in and sign-out` — Connect Supabase Auth. Verify a returning collector can open My Collection and signing out closes access.
 - [ ] `feat(db): model albums, releases, and private owned copies` — Add migrations and owner policies together. Using two accounts, verify one can store two copies of an album while the other cannot read or change either copy.
 - [ ] `feat(collection): add a copy manually and list it` — Accept artist, album, and format, with pressing optional. Save a vinyl record, CD, and cassette and find all three after reloading.
 - [ ] `feat(collection): view and edit copy details` — Add condition, pressing details, purchase price and currency, and notes. Edit one of two copies and verify the other retains its original details.
