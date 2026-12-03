@@ -1,0 +1,84 @@
+:root {
+  color-scheme: light;
+  background: #f7f4ed;
+  color: #29261f;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.masthead, main {
+  width: min(70rem, 90%);
+  margin-inline: auto;
+}
+
+.masthead {
+  padding-block: 1.4rem;
+  border-bottom: 1px solid #aaa394;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  font-weight: 750;
+  letter-spacing: -.04em;
+  font-size: 1.3rem;
+}
+
+.brand::before {
+  content: "";
+  width: 1.6rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #29261f 8%, #e5a264 9% 30%, #29261f 31%);
+}
+
+main { padding-block: clamp(2.5rem, 6vw, 5rem); }
+h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; }
+h1 {
+  margin: 0 0 1.75rem;
+  font-size: clamp(3.1rem, 8vw, 6rem);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+}
+
+.crate {
+  display: flex;
+  gap: clamp(2rem, 7vw, 6rem);
+  align-items: center;
+  justify-content: center;
+  padding: clamp(2.5rem, 6vw, 5rem) 6%;
+  border-block: 1px solid #b8af9e;
+  background: #ede7da;
+}
+
+.record-art { position: relative; flex: none; width: min(16rem, 100%); aspect-ratio: 1.4; }
+.disc, .sleeve { position: absolute; aspect-ratio: 1; }
+.disc {
+  width: 65%;
+  top: 3%;
+  right: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #29261f 1.5%, #e3a567 2% 22%, transparent 23%),
+    repeating-radial-gradient(circle, #262521 0 2px, #423f36 3px, #262521 4px);
+}
+.sleeve {
+  bottom: 0;
+  left: 2%;
+  width: 66%;
+  transform: rotate(-5deg);
+  background: repeating-linear-gradient(135deg, #a64125 0 12%, #df945b 12% 18%, #edc08a 18% 23%);
+  border: 1px solid #99442d;
+  box-shadow: 2px 4px 5px #43342026;
+}
+
+h2 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.045em; }
+p { max-width: 32ch; margin: .7rem 0 0; color: #595347; line-height: 1.6; }
+
+@media (max-width: 40rem) {
+  .crate { flex-direction: column; text-align: center; }
+  .record-art { width: min(12rem, 90%); }
+}
