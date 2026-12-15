@@ -23,7 +23,7 @@ body { margin: 0; }
 
 .auth-form { display: grid; gap: 1.2rem; max-width: 24rem; }
 .auth-form label { display: grid; gap: .4rem; font-weight: 600; }
-.auth-form input { min-width: 0; padding: .8rem; font: inherit; border: 1px solid #847a68; border-radius: .25rem; }
+.auth-form input, .auth-form select { min-width: 0; padding: .8rem; font: inherit; border: 1px solid #847a68; border-radius: .25rem; }
 button { padding: .65rem 1.15rem; background: #39352b; color: white; border: 0; border-radius: .25rem; font: inherit; cursor: pointer; }
 
 .brand {
@@ -51,6 +51,25 @@ h1 {
   line-height: 1.05;
   letter-spacing: -.055em;
 }
+
+.collection-heading, .actions, .copies li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.collection-heading { flex-wrap: wrap; margin-bottom: 1.75rem; }
+.collection-heading h1 { margin: 0; }
+.collection-heading button, .actions button:last-child { background: #963c20; }
+dialog { width: min(92%, 28rem); padding: clamp(1rem, 4vw, 2rem); border: none; background: #f7f4ed; color: inherit; }
+dialog::backdrop { background: #29261f88; }
+.actions { flex-wrap: wrap; }
+button:disabled { opacity: .7; cursor: wait; }
+.copies { margin: 0; padding: 0; border-top: 1px solid #aaa394; }
+.copies li { padding: 1.3rem 0; border-bottom: 1px solid #b8af9e; overflow-wrap: anywhere; }
+.copies h2 { font-size: 1.85rem; }
+.copies p { margin: .2rem 0 0; }
+.copies li div:last-child { text-align: right; max-width: 45%; }
 
 .crate {
   display: flex;

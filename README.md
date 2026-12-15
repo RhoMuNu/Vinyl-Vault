@@ -6,6 +6,8 @@ A responsive collection app for vinyl records, CDs, and cassettes. Returning col
 
 Use Node.js 22.12 or newer and npm. Copy `.env.example` to `.env.local` in the repository root. Set `SUPABASE_URL` to your project's API URL and `SUPABASE_PUBLISHABLE_KEY` to its publishable key. For a local Supabase stack, use the API URL and publishable key from `supabase status`.
 
+Apply the SQL files in `supabase/migrations` in timestamp order to the same Supabase project. For a local stack, run `supabase migration up` from the project root. For a hosted project, run any pending files in its SQL Editor.
+
 Enable the Email provider in Supabase Auth. For a new project, create a confirmed collector with an email and password under Authentication → Users. From the repository root, install dependencies and start the app.
 
 ```sh

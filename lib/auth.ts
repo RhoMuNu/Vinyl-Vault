@@ -1,4 +1,15 @@
 import { createServerClient, type CookieMethodsServer } from "@supabase/ssr";
+import { cookies } from "next/headers";
+
+export async function actionClient() {
+  const jar = await cookies();
+  return authClient({
+    getAll: () => jar.getAll(),
+    setAll(updates) {
+      for (const { name, value, options } of updates) jar.set(name, value, options);
+    },
+  });
+}
 
 export function authConfigured() {
   return Boolean(process.env.SUPABASE_URL && process.env.SUPABASE_PUBLISHABLE_KEY);

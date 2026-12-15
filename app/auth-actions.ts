@@ -1,18 +1,7 @@
 "use server";
 
-import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
-import { authClient, authConfigured } from "../lib/auth";
-
-async function actionClient() {
-  const jar = await cookies();
-  return authClient({
-    getAll: () => jar.getAll(),
-    setAll(updates) {
-      for (const { name, value, options } of updates) jar.set(name, value, options);
-    },
-  });
-}
+import { actionClient, authConfigured } from "../lib/auth";
 
 export async function signIn(form: FormData) {
   if (!authConfigured()) redirect("/sign-in");
