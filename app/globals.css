@@ -23,7 +23,11 @@ body { margin: 0; }
 
 .auth-form { display: grid; gap: 1.2rem; max-width: 24rem; }
 .auth-form label { display: grid; gap: .4rem; font-weight: 600; }
-.auth-form input, .auth-form select { min-width: 0; padding: .8rem; font: inherit; border: 1px solid #847a68; border-radius: .25rem; }
+.auth-form input, .auth-form select, .auth-form textarea { min-width: 0; padding: .8rem; font: inherit; border: 1px solid #847a68; border-radius: .25rem; }
+.details { gap: .9rem; overflow-wrap: anywhere; }
+.details textarea { resize: vertical; }
+.purchase { display: grid; grid-template-columns: minmax(0, 2fr) minmax(6rem, 1fr); gap: .75rem; }
+.copies button { margin-top: .6rem; background: transparent; color: #963c20; text-decoration: underline; padding: .4rem 0; }
 button { padding: .65rem 1.15rem; background: #39352b; color: white; border: 0; border-radius: .25rem; font: inherit; cursor: pointer; }
 
 .brand {
